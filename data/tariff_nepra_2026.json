@@ -1,0 +1,72 @@
+{
+  "name": "NEPRA uniform residential tariff (A-1)",
+  "source": "S.R.O. No. 279(I)/2026, February 2026 - A-1 General Supply Tariff, Residential, as published in the IESCO Tariff Guide (https://www.iesco.com.pk/tariff-guide)",
+  "applies_to": "All XWDISCOs (IESCO, LESCO, PESCO, FESCO, GEPCO, MEPCO, HESCO, SEPCO, QESCO, TESCO) and K-Electric under the uniform tariff",
+  "currency": "PKR",
+  "excludes": "GST, electricity duty, fuel charges adjustment (FCA), quarterly adjustments and other surcharges shown separately on the bill",
+  "categories": {
+    "lifeline": {
+      "type": "slab",
+      "label": "Protected - Lifeline",
+      "billing": "single_slab",
+      "max_units": 100,
+      "slabs": [
+        {"upto": 50, "rate": 3.95, "fixed_per_kw": 0},
+        {"upto": 100, "rate": 7.74, "fixed_per_kw": 0}
+      ],
+      "min_charge": {"single": 75, "three": 150}
+    },
+    "protected": {
+      "type": "slab",
+      "label": "Protected",
+      "billing": "previous_slab_benefit",
+      "max_units": 200,
+      "slabs": [
+        {"upto": 100, "rate": 10.54, "fixed_per_kw": 200},
+        {"upto": 200, "rate": 13.01, "fixed_per_kw": 300}
+      ]
+    },
+    "unprotected": {
+      "type": "slab",
+      "label": "Un-Protected",
+      "billing": "single_slab",
+      "max_units": null,
+      "slabs": [
+        {"upto": 100, "rate": 22.44, "fixed_per_kw": 275},
+        {"upto": 200, "rate": 28.91, "fixed_per_kw": 300},
+        {"upto": 300, "rate": 33.10, "fixed_per_kw": 350},
+        {"upto": 400, "rate": 36.46, "fixed_per_kw": 400},
+        {"upto": 500, "rate": 38.95, "fixed_per_kw": 500},
+        {"upto": 600, "rate": 40.22, "fixed_per_kw": 675},
+        {"upto": 700, "rate": 41.85, "fixed_per_kw": 675},
+        {"upto": null, "rate": 47.20, "fixed_per_kw": 675}
+      ]
+    },
+    "tou": {
+      "type": "tou",
+      "label": "Time of Use (sanctioned load 5 kW & above)",
+      "peak_rate": 46.85,
+      "offpeak_rate": 34.53,
+      "fixed_per_kw": 675,
+      "fixed_load_fraction": 0.5
+    }
+  },
+  "tou_mandatory_from_kw": 5,
+  "peak_hours": {
+    "comment": "NEPRA peak windows (4 h/day); remaining 20 h are off-peak. Source: NEPRA decision TCD-01 PESCO (05-03-2025).",
+    "windows": {
+      "12": ["17:00", "21:00"], "1": ["17:00", "21:00"], "2": ["17:00", "21:00"],
+      "3": ["18:00", "22:00"], "4": ["18:00", "22:00"], "5": ["18:00", "22:00"],
+      "6": ["19:00", "23:00"], "7": ["19:00", "23:00"], "8": ["19:00", "23:00"],
+      "9": ["18:00", "22:00"], "10": ["18:00", "22:00"], "11": ["18:00", "22:00"]
+    }
+  },
+  "rules": [
+    "Only protected residential consumers get the benefit of one previous slab; lifeline consumers get no slab benefit.",
+    "Un-protected consumers pay ALL units at the rate of the slab their monthly consumption falls in.",
+    "Fixed charges for non-ToU consumers = rate (Rs/kW/month) of the slab reached x sanctioned load.",
+    "Fixed charges for ToU consumers = 675 Rs/kW/month x max(50% of sanctioned load, MDI).",
+    "Where no fixed charge applies (lifeline) a minimum monthly charge applies: Rs 75 single phase, Rs 150 three phase.",
+    "A protected consumer is one who used 200 units or less in each of the last 6 months; one month above 200 units removes that status."
+  ]
+}

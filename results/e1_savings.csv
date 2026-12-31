@@ -1,0 +1,7 @@
+Household,Mode,Usual units,Plan units,Usual bill (Rs),Plan bill (Rs),Saving (Rs),Saving (%),Problems fixed,Peak demand (kW),Runtime (s)
+"Summer AC home (3 kW, standard meter)",Normal,702,702,35159,35159,0,0.0,4,2.90 -> 2.43,0.62
+"Summer AC home (3 kW, standard meter)",Eco,702,691,35159,30943,4216,12.0,4,2.90 -> 1.90,0.66
+"Large home with EV (7 kW, Time-of-Use meter)",Normal,1509,1509,66132,59437,6695,10.1,1,8.15 -> 4.40,0.6
+"Large home with EV (7 kW, Time-of-Use meter)",Eco,1509,1485,66132,58152,7980,12.1,1,8.15 -> 4.60,0.78
+Winter protected home (2 kW),Normal,202,202,7386,7386,0,0.0,1,1.30 -> 1.30,0.4
+Winter protected home (2 kW),Eco,202,195,7386,2890,4496,60.9,1,1.30 -> 1.30,0.42

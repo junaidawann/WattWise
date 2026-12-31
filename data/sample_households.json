@@ -1,0 +1,267 @@
+[
+  {
+    "name": "Summer AC home (3 kW, standard meter)",
+    "description": "Un-protected family home in June on a medium-loss feeder. The family keeps a 2.5 kW limit so the breaker does not trip; ironing while the AC runs breaks it, several habits clash with load-shedding, and the month is heading just past the 700-unit slab.",
+    "outage_preset": "Medium-loss feeder (4 h/day)",
+    "sanctioned_load_kw": 3.0,
+    "category": "unprotected",
+    "meter": "standard",
+    "phase": "single",
+    "max_load_kw": 2.5,
+    "month": 6,
+    "units_so_far": 292,
+    "days_elapsed": 12,
+    "cycle_days": 30,
+    "appliances": [
+      {
+        "name": "Refrigerator",
+        "power_w": 150,
+        "duration_min": 1440,
+        "usual_starts": "00:00",
+        "shiftable": false
+      },
+      {
+        "name": "Ceiling fans (4)",
+        "power_w": 300,
+        "duration_min": 1440,
+        "usual_starts": "00:00",
+        "shiftable": false
+      },
+      {
+        "name": "LED lights",
+        "power_w": 120,
+        "duration_min": 330,
+        "usual_starts": "18:30",
+        "shiftable": false
+      },
+      {
+        "name": "LED TV",
+        "power_w": 100,
+        "duration_min": 180,
+        "usual_starts": "20:00",
+        "shiftable": false
+      },
+      {
+        "name": "Router & chargers",
+        "power_w": 30,
+        "duration_min": 1440,
+        "usual_starts": "00:00",
+        "shiftable": false
+      },
+      {
+        "name": "Air conditioner",
+        "power_w": 1200,
+        "duration_min": 240,
+        "runs_per_day": 2,
+        "window_start": "12:00",
+        "window_end": "08:00",
+        "usual_starts": "02:00, 21:00",
+        "min_duration_min": 180,
+        "min_gap_min": 60
+      },
+      {
+        "name": "Water pump",
+        "power_w": 750,
+        "duration_min": 60,
+        "runs_per_day": 2,
+        "window_start": "05:00",
+        "window_end": "22:00",
+        "usual_starts": "07:00, 18:00",
+        "min_gap_min": 240
+      },
+      {
+        "name": "Washing machine",
+        "power_w": 500,
+        "duration_min": 90,
+        "window_start": "08:00",
+        "window_end": "18:00",
+        "usual_starts": "10:30",
+        "after": "Water pump"
+      },
+      {
+        "name": "Iron",
+        "power_w": 1000,
+        "duration_min": 30,
+        "window_start": "07:00",
+        "window_end": "23:00",
+        "usual_starts": "21:30"
+      }
+    ],
+    "peak_units_so_far": 78
+  },
+  {
+    "name": "Large home with EV (7 kW, Time-of-Use meter)",
+    "description": "7 kW connection, so the Time-of-Use tariff is mandatory. The EV is plugged in at 19:00 and the lounge AC runs into the 19:00-23:00 June peak; shifting them cuts peak units and the maximum-demand (MDI) fixed charge.",
+    "outage_preset": "No load-shedding",
+    "sanctioned_load_kw": 7.0,
+    "category": "unprotected",
+    "meter": "tou",
+    "phase": "three",
+    "max_load_kw": 7.0,
+    "month": 6,
+    "units_so_far": 480,
+    "days_elapsed": 10,
+    "cycle_days": 30,
+    "appliances": [
+      {
+        "name": "Refrigerator",
+        "power_w": 150,
+        "duration_min": 1440,
+        "usual_starts": "00:00",
+        "shiftable": false
+      },
+      {
+        "name": "Deep freezer",
+        "power_w": 200,
+        "duration_min": 1440,
+        "usual_starts": "00:00",
+        "shiftable": false
+      },
+      {
+        "name": "Ceiling fans (6)",
+        "power_w": 450,
+        "duration_min": 1440,
+        "usual_starts": "00:00",
+        "shiftable": false
+      },
+      {
+        "name": "LED lights",
+        "power_w": 200,
+        "duration_min": 330,
+        "usual_starts": "18:30",
+        "shiftable": false
+      },
+      {
+        "name": "LED TV",
+        "power_w": 100,
+        "duration_min": 180,
+        "usual_starts": "20:00",
+        "shiftable": false
+      },
+      {
+        "name": "Bedroom AC",
+        "power_w": 1200,
+        "duration_min": 480,
+        "window_start": "21:00",
+        "window_end": "09:00",
+        "usual_starts": "21:00",
+        "min_duration_min": 420
+      },
+      {
+        "name": "Lounge AC",
+        "power_w": 1200,
+        "duration_min": 360,
+        "window_start": "11:00",
+        "window_end": "24:00",
+        "usual_starts": "16:00",
+        "min_duration_min": 300
+      },
+      {
+        "name": "EV charger (16 A)",
+        "power_w": 3600,
+        "duration_min": 180,
+        "window_start": "18:00",
+        "window_end": "08:00",
+        "usual_starts": "19:00"
+      },
+      {
+        "name": "Water pump",
+        "power_w": 750,
+        "duration_min": 60,
+        "runs_per_day": 2,
+        "window_start": "05:00",
+        "window_end": "23:00",
+        "usual_starts": "07:00, 19:30",
+        "min_gap_min": 240
+      },
+      {
+        "name": "Washing machine",
+        "power_w": 500,
+        "duration_min": 90,
+        "window_start": "08:00",
+        "window_end": "22:00",
+        "usual_starts": "19:00",
+        "after": "Water pump"
+      },
+      {
+        "name": "Iron",
+        "power_w": 1000,
+        "duration_min": 60,
+        "window_start": "07:00",
+        "window_end": "23:00",
+        "usual_starts": "20:00"
+      }
+    ]
+  },
+  {
+    "name": "Winter protected home (2 kW)",
+    "description": "Protected consumer in December on a low-loss feeder. The evening room heater pushes the month just above 200 units, which would cost protected status for 6 months; the washing time clashes with load-shedding.",
+    "outage_preset": "Low-loss feeder (2 h/day)",
+    "sanctioned_load_kw": 2.0,
+    "category": "protected",
+    "meter": "standard",
+    "phase": "single",
+    "max_load_kw": 2.0,
+    "month": 12,
+    "units_so_far": 102,
+    "days_elapsed": 15,
+    "cycle_days": 30,
+    "appliances": [
+      {
+        "name": "Refrigerator",
+        "power_w": 120,
+        "duration_min": 1440,
+        "usual_starts": "00:00",
+        "shiftable": false
+      },
+      {
+        "name": "LED lights",
+        "power_w": 80,
+        "duration_min": 360,
+        "usual_starts": "17:00",
+        "shiftable": false
+      },
+      {
+        "name": "LED TV",
+        "power_w": 100,
+        "duration_min": 180,
+        "usual_starts": "19:00",
+        "shiftable": false
+      },
+      {
+        "name": "Water pump",
+        "power_w": 375,
+        "duration_min": 60,
+        "window_start": "06:00",
+        "window_end": "20:00",
+        "usual_starts": "08:00"
+      },
+      {
+        "name": "Washing machine",
+        "power_w": 400,
+        "duration_min": 60,
+        "window_start": "08:00",
+        "window_end": "17:00",
+        "usual_starts": "09:00",
+        "after": "Water pump"
+      },
+      {
+        "name": "Iron",
+        "power_w": 1000,
+        "duration_min": 30,
+        "window_start": "06:00",
+        "window_end": "22:00",
+        "usual_starts": "07:30"
+      },
+      {
+        "name": "Room heater",
+        "power_w": 1000,
+        "duration_min": 120,
+        "window_start": "18:00",
+        "window_end": "24:00",
+        "usual_starts": "20:00",
+        "min_duration_min": 60
+      }
+    ]
+  }
+]

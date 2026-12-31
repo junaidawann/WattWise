@@ -1,0 +1,91 @@
+instance,variant,solved,proved_infeasible,gave_up,nodes,backtracks,ms
+1,Plain backtracking,False,True,False,0,0,0.035677999676408945
+1,+ MRV,False,True,False,0,0,0.013378999938140623
+1,+ MRV + forward checking,False,True,False,0,0,0.012443999821698526
+2,Plain backtracking,False,True,False,0,0,0.010089000170410145
+2,+ MRV,False,True,False,0,0,0.009547999979986344
+2,+ MRV + forward checking,False,True,False,0,0,0.00995800019154558
+3,Plain backtracking,True,False,False,68,11,0.6854459998066886
+3,+ MRV,True,False,False,29,0,0.4376249999040738
+3,+ MRV + forward checking,True,False,False,12,0,1.4132290002635273
+4,Plain backtracking,False,True,False,0,0,0.012139999853388872
+4,+ MRV,False,True,False,0,0,0.010699000085878652
+4,+ MRV + forward checking,False,True,False,0,0,0.007974000254762359
+5,Plain backtracking,True,False,False,37249,6574,249.76185900004566
+5,+ MRV,True,False,False,3994,485,27.782659999957104
+5,+ MRV + forward checking,True,False,False,34,22,4.243803000008484
+6,Plain backtracking,False,True,False,0,0,0.01710700007606647
+6,+ MRV,False,True,False,0,0,0.010937999832094647
+6,+ MRV + forward checking,False,True,False,0,0,0.009369000053993659
+7,Plain backtracking,True,False,False,21,0,0.416244000007282
+7,+ MRV,True,False,False,21,0,0.45656299971597036
+7,+ MRV + forward checking,True,False,False,12,0,2.0803880001949437
+8,Plain backtracking,False,True,False,0,0,0.01265500031877309
+8,+ MRV,False,True,False,0,0,0.0094609999905515
+8,+ MRV + forward checking,False,True,False,0,0,0.010454999937792309
+9,Plain backtracking,False,True,False,0,0,0.010103000022354536
+9,+ MRV,False,True,False,0,0,0.008471999990433687
+9,+ MRV + forward checking,False,True,False,0,0,0.009667000085755717
+10,Plain backtracking,True,False,False,23,0,0.4908279997835052
+10,+ MRV,True,False,False,23,0,0.5119689999446564
+10,+ MRV + forward checking,True,False,False,12,0,2.0171659998595715
+11,Plain backtracking,True,False,False,62,3,0.7192769999164739
+11,+ MRV,True,False,False,99,7,0.9680859998297819
+11,+ MRV + forward checking,True,False,False,12,0,1.8346989995734475
+12,Plain backtracking,True,False,False,18530,1437,115.88002200005576
+12,+ MRV,True,False,False,1681,130,10.955232000014803
+12,+ MRV + forward checking,True,False,False,12,0,1.9387979996281501
+13,Plain backtracking,True,False,False,18,0,0.37269699987518834
+13,+ MRV,True,False,False,18,0,0.4395519999889075
+13,+ MRV + forward checking,True,False,False,12,0,1.7839799998000672
+14,Plain backtracking,False,True,False,0,0,0.022304999674815917
+14,+ MRV,False,True,False,0,0,0.010210000255028717
+14,+ MRV + forward checking,False,True,False,0,0,0.010288000339642167
+15,Plain backtracking,True,False,False,50111,13946,366.0612339999716
+15,+ MRV,True,False,False,30,0,0.48196699981417623
+15,+ MRV + forward checking,True,False,False,12,0,1.393243999700644
+16,Plain backtracking,True,False,False,21,0,0.504299000112951
+16,+ MRV,True,False,False,19,0,0.4909720000796369
+16,+ MRV + forward checking,True,False,False,12,0,1.9546959997569502
+17,Plain backtracking,True,False,False,2268,725,16.6798430000199
+17,+ MRV,True,False,False,357,36,2.9829009999957634
+17,+ MRV + forward checking,True,False,False,12,0,1.5007809997769073
+18,Plain backtracking,True,False,False,345,39,2.512831999865739
+18,+ MRV,True,False,False,27,0,0.4503340001065226
+18,+ MRV + forward checking,True,False,False,12,0,1.6023080002014467
+19,Plain backtracking,True,False,False,698,70,4.692969999723573
+19,+ MRV,True,False,False,34,0,0.5875720003132301
+19,+ MRV + forward checking,True,False,False,12,0,2.299769999808632
+20,Plain backtracking,False,False,True,100001,28329,714.4489480001539
+20,+ MRV,True,False,False,19,0,0.46861999999237014
+20,+ MRV + forward checking,True,False,False,12,0,1.6552410002077522
+21,Plain backtracking,True,False,False,23,1,0.40760499996395083
+21,+ MRV,True,False,False,17,0,0.44841299995823647
+21,+ MRV + forward checking,True,False,False,12,0,1.6881440001270676
+22,Plain backtracking,True,False,False,15,0,0.41694499986988376
+22,+ MRV,True,False,False,15,0,0.4546200002550904
+22,+ MRV + forward checking,True,False,False,12,0,2.0162980003988196
+23,Plain backtracking,False,True,False,3135,813,22.518880999996327
+23,+ MRV,False,True,False,30,7,0.28057800000169664
+23,+ MRV + forward checking,False,True,False,10,10,1.514742000381375
+24,Plain backtracking,True,False,False,224,32,1.6929260000324575
+24,+ MRV,True,False,False,1081,138,7.801818000189087
+24,+ MRV + forward checking,True,False,False,13,1,1.7775309997887234
+25,Plain backtracking,False,True,False,0,0,0.015193000308499904
+25,+ MRV,False,True,False,0,0,0.010666999969544122
+25,+ MRV + forward checking,False,True,False,0,0,0.008695999895280693
+26,Plain backtracking,False,False,True,100001,25843,699.1541910001615
+26,+ MRV,False,True,False,242,60,2.061945999685122
+26,+ MRV + forward checking,False,True,False,14,14,1.8225879998681194
+27,Plain backtracking,False,True,False,0,0,0.012705000244750408
+27,+ MRV,False,True,False,0,0,0.010133999694517115
+27,+ MRV + forward checking,False,True,False,0,0,0.01082500011762022
+28,Plain backtracking,True,False,False,14,0,0.484201999825018
+28,+ MRV,True,False,False,14,0,0.47615799985578633
+28,+ MRV + forward checking,True,False,False,12,0,2.064013000108389
+29,Plain backtracking,False,True,False,0,0,0.011883000297530089
+29,+ MRV,False,True,False,0,0,0.010642000233929139
+29,+ MRV + forward checking,False,True,False,0,0,0.010024999937741086
+30,Plain backtracking,True,False,False,275,79,2.2530310002366605
+30,+ MRV,True,False,False,30,2,0.4642710000553052
+30,+ MRV + forward checking,True,False,False,12,0,1.4063470002838585

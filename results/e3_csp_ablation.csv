@@ -1,0 +1,4 @@
+Variant,Solved,Proved infeasible,Gave up (budget),Median values tried,Mean values tried,Mean backtracks,Mean time (ms)
+Plain backtracking,17,11,2,22.0,10436.7,2596.7,73.3
++ MRV,18,12,0,19.0,259.3,28.8,2.0
++ MRV + forward checking,18,12,0,12.0,8.8,1.6,1.3

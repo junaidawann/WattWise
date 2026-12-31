@@ -1,0 +1,13 @@
+Household,Mode,Algorithm,Mean objective (Rs),Worst objective (Rs),Runs reaching best known,Mean time (s)
+Summer AC home,Normal,Simulated annealing,35160.6,35160.6,10/10,0.67
+Summer AC home,Normal,Hill climbing,35160.8,35160.8,10/10,0.6
+Summer AC home,Eco,Simulated annealing,31479.6,31479.6,10/10,0.68
+Summer AC home,Eco,Hill climbing,31479.7,31479.7,10/10,0.67
+Large home with EV,Normal,Simulated annealing,59440.9,59441.0,10/10,0.6
+Large home with EV,Normal,Hill climbing,59658.7,59658.7,0/10,0.57
+Large home with EV,Eco,Simulated annealing,59344.8,59344.8,10/10,0.94
+Large home with EV,Eco,Hill climbing,59344.8,59344.8,10/10,0.78
+Winter protected home,Normal,Simulated annealing,7386.4,7386.4,10/10,0.39
+Winter protected home,Normal,Hill climbing,7386.4,7386.4,10/10,0.38
+Winter protected home,Eco,Simulated annealing,3261.8,3261.8,10/10,0.41
+Winter protected home,Eco,Hill climbing,3261.8,3261.8,10/10,0.39

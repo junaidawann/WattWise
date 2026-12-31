@@ -1,0 +1,5 @@
+Load-shedding,Hours/day,Valid plan,Clashes in usual routine,Plan units,Plan bill (Rs),CSP values tried
+No load-shedding,0.0,True,0,739,36906,6
+Low-loss feeder (2 h/day),2.0,True,0,722,36103,6
+Medium-loss feeder (4 h/day),4.0,True,3,702,35159,6
+High-loss feeder (6 h/day),6.0,True,1,686,30734,6

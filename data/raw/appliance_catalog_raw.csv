@@ -1,0 +1,43 @@
+Appliance,Power,Typical hours/day,Category,Notes
+Air Conditioner (1.5 ton inverter),1.2 kW,8,Cooling,average running draw; nameplate up to 1.8 kW
+air conditioner (1.5 ton inverter) ,1200W,8,cooling,duplicate entry
+Air Conditioner (1 ton inverter),900 W,8,Cooling,
+Air Conditioner (1.5 ton non-inverter),1.8kw,8,Cooling,
+Ceiling Fan (AC motor),75 W,12,Cooling,
+Ceiling Fan (DC inverter),30w,12,Cooling,
+Air Cooler,200,10,Cooling,
+Pedestal Fan,55 W,,cooling,hours missing
+Refrigerator,150 W,24,Kitchen,average incl. compressor cycling
+Deep Freezer,200W,24,Kitchen,
+Microwave Oven,1200 W,0.3,Kitchen,
+Electric Kettle,1.5 kW,0.2,Kitchen,
+Water Dispenser,500W,,Kitchen,hours missing
+Rice Cooker,700 W,0.5,Kitchen,
+Toaster,800W,0.2,Kitchen,
+Blender,0.35 kW,0.1,Kitchen,
+Washing Machine (twin tub),400 W,1,Laundry,
+Washing Machine (automatic),0.5 kW,1.5,Laundry,
+Clothes Iron,1000W,0.5,Laundry,
+Clothes Iron,1 kW,0.5,laundry,duplicate entry
+Water Pump (1 HP),0.75 kW,1,Water,
+Water Pump (0.5 HP),375W,1,Water,
+Electric Geyser,2000 W,2,Water heating,
+Instant Electric Geyser,3kW,0.5,Water Heating,
+Electric Heater (oil-filled),1500 W,4,Heating,
+Room Heater (fan),2 kW,3,heating,
+LED Bulb,12 W,6,Lighting,
+Tube Light (LED),20W,6,Lighting,
+Energy Saver Bulb,25 W,6,Lighting,
+LED TV (43 inch),100 W,5,Entertainment,
+Laptop,60W,6,Computing,
+Desktop Computer,200 W,5,Computing,
+WiFi Router,10 W,24,Computing,
+Vacuum Cleaner,1200W,0.3,Cleaning,
+Hair Dryer,1200 W,0.2,Personal care,
+UPS / Inverter (battery charging),300 W,4,Backup,
+Electric Vehicle Charger,7 kW,3,Transport,
+Treadmill,1500W,0.5,Fitness,
+Sewing Machine,100 W,1,Other,
+Unknown device,,2,Other,power missing
+Faulty reading,-500 W,1,Other,negative power
+Test Socket,0 W,1,Other,zero power

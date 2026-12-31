@@ -1,0 +1,14 @@
+schedule,start,end
+No load-shedding,,
+Low-loss feeder (2 h/day),09:00,10:00
+Low-loss feeder (2 h/day),15:00,16:00
+Medium-loss feeder (4 h/day),07:00,08:00
+Medium-loss feeder (4 h/day),11:00,12:00
+Medium-loss feeder (4 h/day),15:00,16:00
+Medium-loss feeder (4 h/day),23:00,00:00
+High-loss feeder (6 h/day),06:00,07:00
+High-loss feeder (6 h/day),09:00,10:00
+High-loss feeder (6 h/day),12:00,13:00
+High-loss feeder (6 h/day),15:00,16:00
+High-loss feeder (6 h/day),18:00,19:00
+High-loss feeder (6 h/day),01:00,02:00
